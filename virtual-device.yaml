@@ -1,0 +1,7 @@
+name: TestDevice
+owner:
+  ownerType: LOCATION
+  ownerId: ad2cb668-3416-49d4-86d7-e1634bb50868
+deviceProfileId: 0dab464d-b91d-4c3a-bec7-69856f044b6e  
+executionTarget: CLOUD
+roomId: 311c3b97-cde7-43e0-9a10-adebe443b3d2

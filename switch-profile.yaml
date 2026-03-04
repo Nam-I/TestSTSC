@@ -1,0 +1,8 @@
+name: poc-switch-profile
+components:
+  - id: main
+    capabilities:
+      - id: switch
+        version: 1
+metadata:
+  deviceType: Switch
